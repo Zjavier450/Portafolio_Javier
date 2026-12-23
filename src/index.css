@@ -48,9 +48,8 @@ html {
 .btn__light {
   width: fit-content;
   margin:0 auto;
-	background: var(--secondary);
-	border: .2rem solid var(--primary);
-	color: var(--primary);
+	background: var(--ColorDos);
+	color: black;
 }
 .btn__light:hover {
   background: #000000c5;

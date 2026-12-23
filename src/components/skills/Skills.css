@@ -1,0 +1,55 @@
+.skills{
+    background-color: var(--ColorSeis);
+    width: 100%;
+    height: auto;
+    padding: 1rem;
+    border-bottom: 4px solid var(--ColorDos);
+}
+
+.skills__title{
+    text-transform: uppercase;
+}
+
+.skills__cards{
+    justify-content: center;
+    align-items: center;  
+}
+
+.cards{
+    background-color: var(--ColorSiete);
+    border-radius: 10%;
+    margin: 2.5rem auto;
+    width: 250px;
+    padding: 1rem;
+    border: black 3px solid;
+}
+
+.cards h3,
+.cards p{
+    margin: 1rem 2rem;
+    color: white;
+}
+
+@media (width >= 768px){
+    .skills__title{
+        font-size: 2.5rem;
+    }
+
+    .skills__cards{
+        display: flex;
+        justify-content: space-around;
+        align-items: center;
+    }
+
+    .cards h3{
+        font-size: 1.7rem;
+    }
+
+    .cards p{
+        font-size: 1.2rem;
+    }
+
+    .cards{
+        width: 300px;
+    }
+}

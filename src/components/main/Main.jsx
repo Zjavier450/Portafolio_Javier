@@ -3,7 +3,7 @@ import "./Main.css"
 
 const Main = () => {
     return (
-        <main className="principal">
+        <main className="principal" id="main">
             <div className="main__container">
                 <h1 className="main__title">Bienvenido a mi Portafolio</h1>
                 <div className="main__info">
