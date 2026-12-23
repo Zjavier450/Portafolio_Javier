@@ -1,0 +1,117 @@
+.contact{
+    background-color: var(--ColorCuatro);
+    width: 100%;
+    height: auto;
+    padding: 1rem 2rem;
+    border-bottom: 4px solid var(--ColorDos);
+}
+
+.contact__title{
+    font-size: 2rem;
+}
+
+.contact__button{
+    background-color: var(--ColorDos);
+    border-radius: 1rem;
+    font-weight: 800;
+    color: black;
+    margin: 1rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 1rem;
+    cursor: auto;
+    font-weight: 400;
+}
+
+.contact__button__text p{
+    font-size: 15px;
+    margin: 0;
+}
+
+.contact__form{
+    background-color: var(--ColorTres);
+    padding: 1.5rem;
+    border-radius: 4px;
+    width: 100%;
+}
+
+.contact__form form{
+    display: grid;
+    gap: 1rem;
+}
+
+.contact__form textarea,
+.contact__form .button{
+    grid-column: 1 / -1;
+}
+
+.contact__form input,
+.contact__form textarea{
+    width: 100%;
+    background-color: var(--ColorSiete);
+    color: black;
+    border: 0;
+    border-radius: 16px;
+    padding: 0.6rem 1.25rem;
+    outline: none;
+
+}
+
+.contact__form .button{
+    justify-self: center;
+    align-items: center;
+    justify-content: center;
+    gap: .6rem;
+    background-color: var(--ColorSiete);
+    border-radius: 14px;
+    border: none;
+    cursor: pointer;
+}
+
+.contact__icons{
+    margin: 2rem;
+    display: flex;
+    justify-content: center;
+    gap: 1rem;
+    
+}
+
+.contact__icons a{
+    width: 2.5rem;
+    height: 2.5rem;
+    border-radius: 50%;
+    line-height: 2.5rem;
+    font-size: 1.5rem;
+    background-color: #000;
+    color: var(--ColorCuatro);
+}
+
+@media (width >= 768px){
+    .contact__title{
+        font-size: 3rem;
+    }
+
+    .contact__text{
+        display: flex;
+        font-size: 1.5rem;
+        gap: 2rem;
+        padding: 0 auto;
+        margin: 0;
+    }
+
+    .contact__paragrahp__1{
+        width: 50em;
+    }
+
+    .contact__info{
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        gap: 3rem;
+    }
+
+    .contact__form form {
+        grid-template-columns: 1fr 1fr;
+    }
+}

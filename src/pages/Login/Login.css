@@ -1,0 +1,15 @@
+.login{
+    padding: 2rem;
+}
+
+.regresar{
+    background-color: var(--ColorDos);
+    border-radius: 1rem;
+    font-weight: 400;
+    color: black;
+    margin: 1rem;
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    width: fit-content;
+}

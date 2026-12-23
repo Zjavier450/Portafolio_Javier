@@ -1,0 +1,21 @@
+.container{
+    background-color: var(--ColorTres);
+    width: 100%;
+    height: auto;
+    padding: 1rem;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.footer__text{
+    font-size: 14px;
+}
+
+@media (width >= 768px){
+    .footer{
+        display: flex;
+        flex-direction: row;
+        justify-content: space-between;
+    }
+}

@@ -1,7 +1,7 @@
 
-
-
 import "./Header.css"
+
+import { Link } from "react-router";
 
 const Header = () => {
     return (
@@ -10,10 +10,14 @@ const Header = () => {
                 <p className="navbar__logo">Desarrollador de Software</p>
                 <ul className="navbar__menu">
                     <li><a href="#">Inicio</a></li>
-                    <li><a href="#">Sobre mí</a></li>
-                    <li><a href="#">Proyectos</a></li>
-                    <li><a href="#">Github</a></li>
-                    <li><a href="#">Contacto</a></li>
+                    <li><a href="#main">Sobre mí</a></li>
+                    <li><a href="#proyects">Proyectos</a></li>
+                    <li><a href="#skills">Skills</a></li>
+                    <li><a href="#contact">Contacto</a></li>
+
+                    <li><Link to="/login">Ingresar</Link></li>
+                    <li><Link to="/register">Registar</Link></li>
+
                 </ul>
             </nav>
         </header>
